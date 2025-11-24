@@ -1,0 +1,327 @@
+HTTrack3.49-5 launched on Sat, 22 Nov 2025 15:27:28 at http://https://www.samaeararangua.com.br/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/*
+(webhttrack -q -%i -w http://https://www.samaeararangua.com.br/ -O "/home/vitoria/websites/ihcdois" -n -%P -s0 -p7 -D -a -K0 -c4 -%k -A100000 -F "Mozilla/4.5 (compatible; Linux Mozilla 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -%s -%u )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+15:39:06	Error: 	"Not Found" (404) at link https://www.samaeararangua.com.br/fotos/arq_portaria (from https://www.samaeararangua.com.br/legislacao)
+15:43:08	Error: 	"Not Found" (404) at link https://www.samaeararangua.com.br/servicos/6/<img class='left' src='/fotos/foto.php?src=nm_foto_2020_08_10__15_18_32.pdf&w=302&h=226&m=u'%20height='226'%20width='302'> (from https://www.samaeararangua.com.br/servicos/6/decreto-n-8821-de-14-de-maio-de-2019-dispe-sobre-a-fixao-da-tarifa-de-esgoto)
+15:43:09	Error: 	"Not Found" (404) at link https://www.samaeararangua.com.br/servicos/9/<img class='left' src='/fotos/foto.php?src=nm_foto_2023_01_03__15_22_06_.pdf&w=302&h=226&m=u'%20height='226'%20width='302'> (from https://www.samaeararangua.com.br/servicos/9/decreto-n-10752-de-05-de-agosto-de-2022-altera-os-valores-da-tabela-de-consumo-bsico-dos-servios-efetuados-pelo-servio-autnomo-municipal-de-gua-e-esgoto--samae)
+15:43:15	Error: 	"Not Found" (404) at link https://www.samaeararangua.com.br/servicos/10/<img class='left' src='/fotos/foto.php?src=nm_foto_2025_04_25__14_04_48_.pdf&w=302&h=226&m=u'%20height='226'%20width='302'> (from https://www.samaeararangua.com.br/servicos/10/decreto-que-altera-os-valores-da-tabela-de-consumo-samae-2025)
+15:43:15	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_11_12__16_36_44_.jpeg&w=302&h=226&m=u
+15:43:15	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_11_10__16_18_04_.jpeg&w=302&h=226&m=u
+15:43:17	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_11_10__16_18_29_.jpeg&w=302&h=226&m=u
+15:43:18	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_11_05__16_47_24_.jpeg&w=302&h=226&m=u
+15:43:21	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): samaeararangua.com.br//fotos/foto.php?src=nm_foto_2014_04_04__13_52_40.jpg&w=302&h=226&m=u
+15:43:25	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): samaeararangua.com.br//fotos/foto.php?src=ft_com_2015_07_30__09_15_17.jpg&w=302&h=226&m=u
+15:43:25	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_10_21__16_31_30_.jpg&w=302&h=226&m=u
+15:43:25	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_11_05__13_49_52_.jpeg&w=302&h=226&m=u
+15:43:25	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_10_02__19_57_14_.jpeg&w=302&h=226&m=u
+15:43:26	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_09_29__11_46_02_.jpeg&w=302&h=226&m=u
+15:43:27	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_09_22__14_54_36_.jpg&w=302&h=226&m=u
+15:43:27	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_09_12__17_54_27_.jpeg&w=302&h=226&m=u
+15:43:28	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_09_12__17_29_49_.jpeg&w=302&h=226&m=u
+15:43:29	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_09_01__13_53_45_.jpeg&w=302&h=226&m=u
+15:43:29	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_08_20__18_43_01_.jpeg&w=302&h=226&m=u
+15:43:29	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_07_24__16_57_38_.jpeg&w=302&h=226&m=u
+15:43:29	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_07_23__15_50_19_.jpeg&w=302&h=226&m=u
+15:43:30	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_07_14__15_24_00_.jpeg&w=302&h=226&m=u
+15:43:31	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_07_08__16_49_03_.jpeg&w=302&h=226&m=u
+15:43:31	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_06_26__16_34_18_.png&w=302&h=226&m=u
+15:43:32	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_06_24__14_43_29_.jpeg&w=302&h=226&m=u
+15:43:33	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_06_23__14_02_29_.jpeg&w=302&h=226&m=u
+15:45:08	Warning: 	HTML file (24204 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2651/samae-de-ararangu-realiza-limpeza-da-praa-do-bairro-cidade-alta
+15:45:09	Warning: 	HTML file (23894 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2650/samae-realiza-limpeza-no-calado-para-as-festividades-natalinas-de-ararangu-
+15:45:11	Warning: 	HTML file (24218 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2649/samae-de-ararangu-promove-capacitao-com-colaboradores-das-estaes-de-tratamento-de-gua-e-esgoto
+15:45:12	Warning: 	HTML file (18815 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/dicas
+15:46:26	Warning: 	HTML file (24401 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2647/parque-belinzoni-comea-a-receber-projeto-de-arborizao-executado-pelo-samae
+15:46:27	Warning: 	HTML file (25269 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2646/samae-de-ararangu-realiza-leilo-pblico-de-veculos
+15:46:28	Warning: 	HTML file (25125 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2645/samae-de-ararangu-destaca-gesto-eficiente-e-investimentos-milionrios-em-encontro-com-a-imprensa
+15:46:29	Warning: 	HTML file (24578 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2644/com-recursos-prprios-samae-de-ararangu-compra-escavadeira-anfbia-de-ltima-gerao
+15:46:31	Warning: 	HTML file (26259 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2643/mais-de-650-alunos-participam-do-concurso-de-desenho-e-redao-do-samae
+15:46:32	Warning: 	HTML file (24834 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2642/samae-amplia-rede-de-abastecimento-de-gua-na-comunidade-de-soares
+15:46:33	Warning: 	HTML file (24454 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2641/samae-amplia-rede-de-esgoto-no-bairro-urussanguinha
+15:46:34	Warning: 	HTML file (24492 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2640/samae-de-ararangu-e-ufsc-faro-parceria-para-estudo-sobre-destinao-de-lodos-das-estaes-de-gua
+15:46:35	Warning: 	HTML file (25374 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2639/gua-de-qualidade-samae-prepara-entrega-da-estao-mais-moderna-da-histria-de-ararangu
+15:46:37	Warning: 	HTML file (24888 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2637/esgoto-irregular-samae-comea-fiscalizao-em-imveis-reincidentes-em-ararangu
+15:46:38	Warning: 	HTML file (24508 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2636/samae-de-ararangu-inicia-fiscalizao-de-imveis-que-ainda-no-esto-ligados-rede-de-esgoto
+15:46:39	Warning: 	HTML file (24700 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2635/samae-de-ararangu-recebe-novo-caminho-para-hidrojateamento-e-suco-de-esgoto
+15:46:40	Warning: 	HTML file (24775 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2634/samae-prazo-para-entrega-digital-de-projetos-de-engenharia-ampliado-at-31-de-julho
+15:46:41	Warning: 	HTML file (25153 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2633/samae-de-ararangu-promove-sipat-com-foco-na-sade-e-segurana-no-trabalho
+15:46:42	Warning: 	HTML file (24817 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2631/samae-de-ararangu-realiza-mais-uma-edio-da-semana-de-preveno-de-acidentes-de-trabalho
+15:46:44	Warning: 	HTML file (25367 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2630/samae-de-ararangu-amplia-frota-com-caminho-pipa-de-12-mil-litros
+15:46:45	Warning: 	HTML file (36036 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/pagina/1
+15:46:46	Warning: 	HTML file (26275 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/fotos/arq_portaria
+15:46:48	Error: 	"Not Found" (404) at link https://www.samaeararangua.com.br/fotos/arq_portaria (from https://www.samaeararangua.com.br/legislacao)
+15:46:48	Warning: 	HTML file (16094 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/servicos/6/decreto-n-8821-de-14-de-maio-de-2019-dispe-sobre-a-fixao-da-tarifa-de-esgoto
+15:46:49	Warning: 	HTML file (16738 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/dicas/15/utilize-corretamente
+15:46:50	Warning: 	HTML file (16739 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/dicas/14/utilize-corretamente
+15:46:51	Warning: 	HTML file (16751 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/dicas/7/saiba-mais
+15:46:51	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_dica_2015_03_18__10_38_23.png&w=302&h=226&m=u
+15:46:52	Warning: 	HTML file (16751 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/dicas/6/saiba-mais
+15:46:52	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_dica_2015_03_18__10_37_57.png&w=302&h=226&m=u
+15:46:52	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_11_05__13_49_52_.jpeg&w=800&h=600&m=u
+15:46:53	Warning: 	HTML file (15383 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/dicas/pagina/1
+15:46:54	Warning: 	HTML file (25244 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2629/samae-de-ararangu-alerta-para-resduos-inadequados-jogados-na-rede-de-esgoto
+15:46:56	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_06_23__13_58_41_.jpeg&w=302&h=226&m=u
+15:46:57	Warning: 	HTML file (24000 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2628/alunos-de-engenharia-da-ufsc-realizam-visita-tcnica-em-estaes-do-samae
+15:46:57	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_06_11__18_28_24_.jpeg&w=302&h=226&m=u
+15:46:58	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_06_11__17_37_34_.jpeg&w=302&h=226&m=u
+15:46:59	Warning: 	HTML file (24575 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2627/samae-de-ararangu-marca-presena-na-feira-aciva-de-profisses-com-aes-educativas-e-distribuio-de-gua
+15:46:59	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_05_16__18_14_24_.jpeg&w=302&h=226&m=u
+15:47:00	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_05_14__15_31_54_.jpeg&w=302&h=226&m=u
+15:47:01	Warning: 	HTML file (24945 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2626/samae-na-escola-alunos-da-escola-castro-alves-participam-de-palestra-e-visitam-estao-de-tratamento-de-gua
+15:47:01	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_05_07__16_03_21_.jpeg&w=302&h=226&m=u
+15:47:02	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_04_23__16_18_10_.jpeg&w=302&h=226&m=u
+15:47:03	Warning: 	HTML file (24518 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2625/samae-de-ararangu-finaliza-primeiro-trecho-de-implantao-de-rede-de-esgoto-na-rua-antnio-bertoncini
+15:47:03	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_04_07__16_32_11_.jpeg&w=302&h=226&m=u
+15:47:03	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_04_16__16_35_09_.jpeg&w=302&h=226&m=u
+15:47:04	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_04_01__16_27_49_.jpeg&w=302&h=226&m=u
+15:47:05	Warning: 	HTML file (24507 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2624/ararangu-prefeitura-e-samae-criam-protocolo-digital-para-projetos-de-engenharia
+15:47:05	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_26__18_48_38_.jpg&w=302&h=226&m=u
+15:47:05	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_26__18_46_42_.jpg&w=302&h=226&m=u
+15:47:06	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_23__18_27_34_.jpg&w=302&h=226&m=u
+15:47:07	Warning: 	HTML file (24023 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2622/samae-realiza-obra-de-expanso-da-rede-de-esgoto-na-urussanguinha
+15:47:07	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_23__17_50_42_.jpg&w=302&h=226&m=u
+15:47:08	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_23__17_47_56_.jpg&w=302&h=226&m=u
+15:47:08	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_20__13_13_10_.jpg&w=302&h=226&m=u
+15:47:09	Warning: 	HTML file (24018 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2621/estudantes-visitam-estao-de-tratamento-de-gua-em-ararangu
+15:47:09	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_20__13_12_16_.jpg&w=302&h=226&m=u
+15:47:10	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_20__13_10_13_.jpg&w=302&h=226&m=u
+15:47:10	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_16__08_38_27_.jpg&w=302&h=226&m=u
+15:47:10	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_20__13_11_20_.jpg&w=302&h=226&m=u
+15:47:11	Warning: 	HTML file (23930 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2620/servidor-do-samae-celebra-50-anos-de-dedicao-autarquia-araranguaense
+15:47:12	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_16__08_34_19_.jpg&w=302&h=226&m=u
+15:47:12	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_13__12_09_16_.jpg&w=302&h=226&m=u
+15:47:12	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_16__08_35_34_.jpg&w=302&h=226&m=u
+15:47:13	Warning: 	HTML file (24126 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2618/ararangu-145-anos-samae-ser-homenageado-pela-assembleia-legislativa-de-santa-catarina
+15:47:14	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_13__12_08_24_.jpg&w=302&h=226&m=u
+15:47:14	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_10__16_22_37_.jpg&w=302&h=226&m=u
+15:47:14	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_10__16_08_15_.jpg&w=302&h=226&m=u
+15:47:15	Warning: 	HTML file (23691 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2617/samae-mais-perto-de-voc
+15:47:16	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_10__15_56_41_.jpg&w=302&h=226&m=u
+15:47:16	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_10__15_55_17_.jpg&w=302&h=226&m=u
+15:47:16	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_10__16_00_52_.jpg&w=302&h=226&m=u
+15:47:17	Warning: 	HTML file (23566 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2616/samae-faz-limpeza-na-ponte-gicomo-mazzuco
+15:47:18	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_05__15_01_43_.jpg&w=302&h=226&m=u
+15:47:18	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_05__14_58_41_.jpg&w=302&h=226&m=u
+15:47:18	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_05__15_55_29_.jpg&w=302&h=226&m=u
+15:47:19	Warning: 	HTML file (24638 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2615/poos-de-visitas-pvs-proporcionam-acesso-e-efetividade-s-redes-de-esgoto
+15:47:20	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_02__12_31_46_.jpg&w=302&h=226&m=u
+15:47:20	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_02__12_27_01_.jpg&w=302&h=226&m=u
+15:47:20	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_05__14_56_08_.jpg&w=302&h=226&m=u
+15:47:21	Warning: 	HTML file (22615 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2614/boas-festas
+15:47:22	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_02__12_22_27_.jpg&w=302&h=226&m=u
+15:47:22	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_02__12_24_00_.jpg&w=302&h=226&m=u
+15:47:22	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_02__12_25_46_.jpg&w=302&h=226&m=u
+15:47:23	Warning: 	HTML file (24740 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2613/a-importncia-de-higienizar-a-caixa-dgua
+15:47:23	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_11_28__14_59_48_.jpg&w=302&h=226&m=u
+15:47:24	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_11_25__17_25_10_.jpg&w=302&h=226&m=u
+15:47:24	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_11_28__14_56_48_.jpg&w=302&h=226&m=u
+15:47:25	Warning: 	HTML file (23973 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2611/deque-de-contemplao-turstica-do-aude-belinzoni
+15:47:25	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_11_25__17_22_52_.jpg&w=302&h=226&m=u
+15:47:26	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_11_25__12_48_32_.jpg&w=302&h=226&m=u
+15:47:26	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_11_25__17_20_12_.jpg&w=302&h=226&m=u
+15:47:27	Warning: 	HTML file (24091 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2610/vai-viajar-siga-estas-dicas-e-aproveite-as-frias
+15:47:27	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_11_25__12_43_31_.png&w=302&h=226&m=u
+15:47:28	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_11_25__12_37_31_.jpg&w=302&h=226&m=u
+15:47:28	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_11_25__12_39_30_.jpg&w=302&h=226&m=u
+15:47:29	Warning: 	HTML file (23834 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2609/delmar-da-silva-ser-velado-hoje-sepultamento-acontece-nesta-sexta-feira
+15:47:30	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_11_14__17_24_58_.jpg&w=302&h=226&m=u
+15:47:31	Warning: 	HTML file (25269 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2608/diretor-do-samae-faz-balano-da-gesto-e-projeta-investimentos
+15:47:31	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_11_14__17_22_03_.jpg&w=302&h=226&m=u
+15:47:31	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_11_13__16_15_04_.jpg&w=302&h=226&m=u
+15:47:32	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_11_11__17_37_32_.jpg&w=302&h=226&m=u
+15:47:33	Warning: 	HTML file (23764 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2607/eta-lagoa-da-serra-recebe-tanque-para-armazenamento-de-geo-clcio
+15:47:33	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_11_11__17_33_30_.jpg&w=302&h=226&m=u
+15:47:33	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_11_11__17_35_09_.jpg&w=302&h=226&m=u
+15:47:34	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_11_08__17_19_27_.jpg&w=302&h=226&m=u
+15:47:35	Warning: 	HTML file (24648 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2605/reao-de-estudante-cego-ao-falar-com-personagem-do-batman-emociona
+15:47:35	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_11_07__17_46_44_.jpg&w=302&h=226&m=u
+15:47:35	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_11_08__16_28_41_.jpg&w=302&h=226&m=u
+15:47:36	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_11_07__17_43_09_.jpg&w=302&h=226&m=u
+15:47:37	Warning: 	HTML file (37240 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/pagina/0
+15:47:37	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_11_06__17_52_20_.jpg&w=302&h=226&m=u
+15:47:37	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_11_07__17_36_17_.jpg&w=302&h=226&m=u
+15:47:38	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_11_06__17_49_37_.jpg&w=302&h=226&m=u
+15:47:39	Warning: 	HTML file (23754 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2603/dia-do-pedreiro
+15:47:39	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_11_05__13_29_07_.jpg&w=302&h=226&m=u
+15:47:39	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_11_05__13_31_49_.jpg&w=302&h=226&m=u
+15:47:40	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_11_05__13_26_50_.jpg&w=302&h=226&m=u
+15:47:41	Warning: 	HTML file (25224 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2601/samae-entrega-presentes-de-natal-nos-ceias-bernadete-costa-nolla-e-meimei
+15:47:41	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_10_30__17_23_51_.jpg&w=302&h=226&m=u
+15:47:41	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_10_30__17_26_53_.jpg&w=302&h=226&m=u
+15:47:42	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_10_30__17_22_08_.jpg&w=302&h=226&m=u
+15:47:43	Warning: 	HTML file (23734 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2600/parabns-engenheiros
+15:47:43	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_10_30__17_19_59_.jpg&w=302&h=226&m=u
+15:47:43	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_10_30__17_21_04_.jpg&w=302&h=226&m=u
+15:47:44	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_10_24__17_28_47_.jpg&w=302&h=226&m=u
+15:47:45	Warning: 	HTML file (23608 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2596/ponto-facultativo
+15:47:45	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_10_23__16_59_14_.jpg&w=302&h=226&m=u
+15:47:45	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_10_23__17_07_05_.jpg&w=302&h=226&m=u
+15:47:46	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_10_21__17_33_46_.jpg&w=302&h=226&m=u
+15:47:47	Warning: 	HTML file (24301 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2593/leituristas-do-samae-entregam-faturas-em-23977-imveis
+15:47:47	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_10_21__17_29_55_.jpg&w=302&h=226&m=u
+15:47:47	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_10_21__17_30_45_.jpg&w=302&h=226&m=u
+15:47:48	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_10_18__16_01_41_.jpg&w=302&h=226&m=u
+15:47:49	Warning: 	HTML file (23941 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2592/ligaes-irregulares-so-proibidas-e-podem-causar
+15:47:49	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_10_16__17_35_02_.jpg&w=302&h=226&m=u
+15:47:49	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_10_18__13_09_00_.jpg&w=302&h=226&m=u
+15:47:50	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_10_16__16_47_08_.jpg&w=302&h=226&m=u
+15:47:51	Warning: 	HTML file (24072 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2591/saiba-como-mudar-a-data-do-vencimento-da-fatura
+15:47:51	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_10_15__16_49_16_.jpg&w=302&h=226&m=u
+15:47:51	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_10_16__16_42_11_.jpg&w=302&h=226&m=u
+15:47:52	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_10_15__16_33_03_.jpg&w=302&h=226&m=u
+15:47:53	Warning: 	HTML file (24708 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2590/rua-antnio-bertoncini-recebe-implantao-da-rede-de-esgoto
+15:47:53	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_10_15__16_28_34_.jpg&w=302&h=226&m=u
+15:47:53	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_10_15__16_30_35_.jpg&w=302&h=226&m=u
+15:47:54	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_10_15__16_11_05_.jpeg&w=302&h=226&m=u
+15:47:55	Warning: 	HTML file (24390 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2589/encanador-e-narrador-de-futebol-
+15:47:55	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_10_14__14_00_29_.jpg&w=302&h=226&m=u
+15:47:55	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_10_15__16_09_08_.jpeg&w=302&h=226&m=u
+15:47:56	Warning: 	HTML file (24533 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2588/saiba-mais-sobre-a-rotina-dos-leituristas
+15:47:57	Warning: 	HTML file (24257 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2587/samae-incentiva-seus-colaboradores-a-estudar
+15:47:57	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): https://www.samaeararangua.com.br/fotos/foto.php?src=dicas_fotos_2015_04_20__15_04_21_c15_r94b12i68n16l.jpg&w=600&h=400&m=p
+15:47:58	Warning: 	HTML file (23776 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2585/natal-da-solidariedade
+15:47:59	Warning: 	HTML file (24884 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2583/aps-limpeza-do-reservatrio-abastecimento-de-gua-j-voltou-ao-normal-no-morro-dos-conventos
+15:48:00	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): samaeararangua.com.br/fotos/foto.php?src=dicas_fotos_2015_04_20__15_04_21_c15_r94b12i68n16l.jpg&w=185&h=139&m=p
+15:48:01	Warning: 	HTML file (23606 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2581/samae-implanta-rede-de-esgoto-no-bairro-cidade-alta
+15:48:01	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): https://www.samaeararangua.com.br/fotos/foto.php?src=dicas_fotos_2015_06_08__10_30_56_c14_r64j98w45g61o.jpg&w=600&h=400&m=p
+15:48:02	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): https://www.samaeararangua.com.br/fotos/foto.php?src=dicas_fotos_2015_06_08__10_31_42_c13_r03w65j79i55c.jpg&w=600&h=400&m=p
+15:48:02	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): https://www.samaeararangua.com.br/fotos/foto.php?src=dicas_fotos_2015_06_08__10_32_21_c12_r91o48y91d44r.jpg&w=600&h=400&m=p
+15:48:03	Warning: 	HTML file (24024 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2580/deque-belinzoni-recebe-a-implantao-de-um-pergolado-coberto
+15:48:04	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): https://www.samaeararangua.com.br/fotos/foto.php?src=dicas_fotos_2015_06_08__10_33_30_c11_r40a87v34i80z.jpg&w=600&h=400&m=p
+15:48:05	Warning: 	HTML file (23977 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2579/parque-belinzoni-tem-acesso-gratuito-e-abre-todos-os-dias-
+15:48:05	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): https://www.samaeararangua.com.br/fotos/foto.php?src=dicas_fotos_2015_06_08__10_33_47_c10_r27j23u57t81e.jpg&w=600&h=400&m=p
+15:48:06	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): https://www.samaeararangua.com.br/fotos/foto.php?src=dicas_fotos_2015_06_08__10_37_41_c8_r14x05g63l80l.jpg&w=600&h=400&m=p
+15:48:07	Warning: 	HTML file (24008 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2578/vai-um-cafezinho-ai
+15:48:07	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): https://www.samaeararangua.com.br/fotos/foto.php?src=dicas_fotos_2015_06_08__10_38_37_c7_r59k61l71k45z.jpg&w=600&h=400&m=p
+15:48:08	Warning: 	HTML file (24984 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2577/nutricionista-alerta-para-a-importncia-da-alimentao-saudvel-e-da-preveno-contra-o-cncer-de-prstata
+15:48:08	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): https://www.samaeararangua.com.br/fotos/foto.php?src=dicas_fotos_2015_06_08__10_39_24_c6_r46d23c43u17u.jpg&w=600&h=400&m=p
+15:48:09	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_dica_2015_03_18__10_37_21.png&w=302&h=226&m=u
+15:48:10	Warning: 	HTML file (24098 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2575/ainda-h-vagas-para-campanha-de-doao-de-sangue
+15:48:10	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_dica_2015_03_18__10_35_10.png&w=302&h=226&m=u
+15:48:11	Warning: 	HTML file (24361 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2574/caixa-padro-para-hidrmetro-necessria-em-novas-ligaes-de-gua
+15:48:12	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_dica_2015_03_18__10_25_39.png&w=302&h=226&m=u
+15:48:12	Warning: 	HTML file (24399 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2573/seja-uma-madrinha-ou-padrinho-escolha-uma-cartinha-e-presenteie-uma-criana
+15:48:13	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_06_23__13_58_41_.jpeg&w=800&h=600&m=u
+15:48:14	Warning: 	HTML file (24941 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2572/aberto-todos-os-dias-parque-belinzoni-vai-receber-rplicas-de-dinossauros
+15:48:16	Warning: 	HTML file (23865 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2571/uso-do-whats-app-comercial-dinamiza-acesso-a-servios
+15:48:16	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_06_11__18_28_24_.jpeg&w=800&h=600&m=u
+15:48:17	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_06_11__17_37_34_.jpeg&w=800&h=600&m=u
+15:48:18	Warning: 	HTML file (24793 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2569/decorao-temtica-e-show-da-famlia-lima-so-destaques
+15:48:20	Warning: 	HTML file (23840 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2567/veja-como-proceder-para-pagar-faturas-por-meio-do-dbito-em-conta
+15:48:22	Warning: 	HTML file (23740 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2565/saiba-como-solicitar-novas-ligaes-e-religaes-de-gua
+15:48:23	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_05_16__18_14_24_.jpeg&w=800&h=600&m=u
+15:48:24	Warning: 	HTML file (23451 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2563/feriado-alusivo-proclamao-da-repblica
+15:48:24	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_05_14__15_31_54_.jpeg&w=800&h=600&m=u
+15:48:24	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_05_07__16_03_21_.jpeg&w=800&h=600&m=u
+15:48:26	Warning: 	HTML file (24029 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2561/amplo-expediente-acesso-virtual-e-planto
+15:48:28	Warning: 	HTML file (24081 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2559/morro-dos-conventos-troca-de-adutora-antecede-a-pavimentao
+15:48:29	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_04_23__16_18_10_.jpeg&w=800&h=600&m=u
+15:48:30	Warning: 	HTML file (24110 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2558/coloninha-implantao-de-rede-de-recalque-em-trs-ruas
+15:48:30	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_04_16__16_35_09_.jpeg&w=800&h=600&m=u
+15:48:32	Warning: 	HTML file (23697 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2557/samae-apoiou-evento-cultural-na-praa-herclio-luz
+15:48:34	Warning: 	HTML file (23652 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2556/uma-imagem-ou-mil-palavras
+15:48:34	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_04_10__17_18_51_.jpeg&w=800&h=600&m=u
+15:48:36	Warning: 	HTML file (24756 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2555/por-que-instalar-caixa-padro-no-hidrmetro
+15:48:38	Warning: 	HTML file (24568 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2553/ces-esperam-tutor-na-porta-do-samae-e-encantam-a-todos
+15:48:39	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_04_07__16_32_11_.jpeg&w=800&h=600&m=u
+15:48:39	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2025_04_01__16_27_49_.jpeg&w=800&h=600&m=u
+15:48:40	Warning: 	HTML file (23736 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2552/adicione-o-whatsapp-comercial-do-samae
+15:48:42	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_26__18_48_38_.jpg&w=800&h=600&m=u
+15:48:42	Warning: 	HTML file (24485 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2550/a-adequada-ligao-do-imvel-a-rede-de-esgoto
+15:48:44	Warning: 	HTML file (25115 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2549/eta-vi-lagoa-do-caver-vai-ampliar-e-qualificar-fornecimento-de-gua
+15:48:46	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_26__18_46_42_.jpg&w=800&h=600&m=u
+15:48:47	Warning: 	HTML file (23992 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2548/estudantes-do-colgio-murialdo-participam-do-programa-samae-na-escola
+15:48:47	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_23__18_27_34_.jpg&w=800&h=600&m=u
+15:48:48	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_23__17_50_42_.jpg&w=800&h=600&m=u
+15:48:49	Warning: 	HTML file (24128 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2547/em-imagens-inditas-agncia-aspekto-mostra-as-belezas-do-deque-e-do-aude-belinzoni
+15:48:51	Warning: 	HTML file (24121 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2546/servidores-do-samae-vo-doar-sangue-ao-hemosc
+15:48:53	Warning: 	HTML file (24256 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2544/rh-do-samae-competncia-no-trabalho-e-aes-espontneas
+15:48:54	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_23__17_49_26_.jpg&w=800&h=600&m=u
+15:48:55	Warning: 	HTML file (24556 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2543/entrevista-com-jairo-costa
+15:48:55	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_23__17_47_56_.jpg&w=800&h=600&m=u
+15:48:56	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_20__13_13_10_.jpg&w=800&h=600&m=u
+15:48:57	Warning: 	HTML file (24632 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2542/colaboradoras-do-samae-participam-de-palestra-sobre-preveno-contra-o-cncer-de-mama
+15:48:58	Warning: 	HTML file (23731 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2541/o-samae-no-para
+15:48:59	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_20__13_12_16_.jpg&w=800&h=600&m=u
+15:49:00	Warning: 	HTML file (24567 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2540/mascote-do-samae-participa-da-feira-estudantil-na-escola-maria-garcia-pessi
+15:49:02	Warning: 	HTML file (24332 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2539/muro-do-parque-belinzoni-alvo-de-pichao
+15:49:03	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_20__13_11_20_.jpg&w=800&h=600&m=u
+15:49:04	Warning: 	HTML file (23836 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2538/samae-apoia-taa-ararangu-de-basquete-de-rua
+15:49:05	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_20__13_10_13_.jpg&w=800&h=600&m=u
+15:49:06	Warning: 	HTML file (24938 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2534/samae-teve-5-sedes-locadas-at-construir-a-sua-prpria-estrutura
+15:49:08	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_20__13_08_43_.jpg&w=800&h=600&m=u
+15:49:08	Warning: 	HTML file (23605 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2531/uma-foto-ou-mil-palavras
+15:49:10	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_16__08_38_27_.jpg&w=800&h=600&m=u
+15:49:10	Warning: 	HTML file (24186 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2527/todos-os-caminhos-levam-para-o-deck-do-aude-belinzoni
+15:49:12	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_16__08_35_34_.jpg&w=800&h=600&m=u
+15:49:12	Warning: 	HTML file (24471 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2525/samae-participa-de-feira-e-congresso-nacional-de-saneamento-em-so-paulo
+15:49:13	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_16__08_34_19_.jpg&w=800&h=600&m=u
+15:49:14	Warning: 	HTML file (23847 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2524/como-proceder-quando-constatada-a-falta-de-gua
+15:49:16	Warning: 	HTML file (24516 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2523/parque-belinzoni-uma-opo-para-atividades-com-a-famlia-caminhadas-e-exerccios
+15:49:16	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_16__08_32_57_.jpg&w=800&h=600&m=u
+15:49:18	Warning: 	HTML file (23693 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2521/sextou-com-muito-trabalho
+15:49:19	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_13__12_09_16_.jpg&w=800&h=600&m=u
+15:49:19	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_13__12_08_24_.jpg&w=800&h=600&m=u
+15:49:20	Warning: 	HTML file (24287 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2519/falta-de-gua-programada-afetar-cinco-bairros-nesta-quinta-feira
+15:49:20	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_13__12_06_43_.jpg&w=800&h=600&m=u
+15:49:22	Warning: 	HTML file (24290 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2516/super-heri-destaca-a-importncia-da-hidratao-
+15:49:24	Warning: 	HTML file (24262 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2515/visitantes-fazem-pedidos-na-fonte-de-gua-do-chafariz
+15:49:24	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_13__12_04_54_.jpg&w=800&h=600&m=u
+15:49:25	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_13__12_03_24_.jpg&w=800&h=600&m=u
+15:49:26	Warning: 	HTML file (23832 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2514/planto-disponibiliza-dois-fones-para-atender-situaes-de-emergncia
+15:49:26	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_10__16_22_37_.jpg&w=800&h=600&m=u
+15:49:28	Warning: 	HTML file (24759 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2512/visita-de-doador-de-medula-emociona-assessora-de-rh
+15:49:28	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_10__16_11_34_.jpg&w=800&h=600&m=u
+15:49:29	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_10__16_08_15_.jpg&w=800&h=600&m=u
+15:49:30	Warning: 	HTML file (24195 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2511/estudantes-escolheram-o-nome-da-mascote-do-samae
+15:49:30	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_10__16_00_52_.jpg&w=800&h=600&m=u
+15:49:31	Warning: 	HTML file (23679 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2510/samae-perto-de-voc
+15:49:31	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_10__15_56_41_.jpg&w=800&h=600&m=u
+15:49:32	Warning: 	HTML file (24512 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2509/leituristas-representam-a-linha-de-frente-do-samae
+15:49:35	Warning: 	HTML file (23375 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2507/parabns-professores-as
+15:49:35	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_10__15_55_17_.jpg&w=800&h=600&m=u
+15:49:36	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_05__15_55_29_.jpg&w=800&h=600&m=u
+15:49:37	Warning: 	HTML file (24220 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/noticias/2503/samae-promove-palestra-sobre-cncer-de-mama-para-servidoras
+15:49:38	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_05__15_01_43_.jpg&w=800&h=600&m=u
+15:49:39	Warning: 	HTML file (15272 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/servicos/6/<img class='left' src='/fotos/foto.php?src=nm_foto_2020_08_10__15_18_32.pdf&w=302&h=226&m=u'%20height='226'%20width='302'>
+15:49:40	Error: 	"Not Found" (404) at link https://www.samaeararangua.com.br/servicos/6/<img class='left' src='/fotos/foto.php?src=nm_foto_2020_08_10__15_18_32.pdf&w=302&h=226&m=u'%20height='226'%20width='302'> (from https://www.samaeararangua.com.br/servicos/6/decreto-n-8821-de-14-de-maio-de-2019-dispe-sobre-a-fixao-da-tarifa-de-esgoto)
+15:49:40	Warning: 	HTML file (15134 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/servicos/9/<img class='left' src='/fotos/foto.php?src=nm_foto_2023_01_03__15_22_06_.pdf&w=302&h=226&m=u'%20height='226'%20width='302'>
+15:49:41	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_05__14_58_41_.jpg&w=800&h=600&m=u
+15:49:41	Error: 	"Not Found" (404) at link https://www.samaeararangua.com.br/servicos/9/<img class='left' src='/fotos/foto.php?src=nm_foto_2023_01_03__15_22_06_.pdf&w=302&h=226&m=u'%20height='226'%20width='302'> (from https://www.samaeararangua.com.br/servicos/9/decreto-n-10752-de-05-de-agosto-de-2022-altera-os-valores-da-tabela-de-consumo-bsico-dos-servios-efetuados-pelo-servio-autnomo-municipal-de-gua-e-esgoto--samae)
+15:49:41	Warning: 	HTML file (16751 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/dicas/5/saiba-mais
+15:49:43	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): samaeararangua.com.br/fotos/foto.php?src=dicas_fotos_2015_06_08__10_30_56_c14_r64j98w45g61o.jpg&w=185&h=139&m=p
+15:49:44	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_05__14_57_25_.jpg&w=800&h=600&m=u
+15:49:45	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): samaeararangua.com.br/fotos/foto.php?src=dicas_fotos_2015_06_08__10_31_42_c13_r03w65j79i55c.jpg&w=185&h=139&m=p
+15:49:45	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_05__14_56_08_.jpg&w=800&h=600&m=u
+15:49:46	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): samaeararangua.com.br/fotos/foto.php?src=dicas_fotos_2015_06_08__10_32_21_c12_r91o48y91d44r.jpg&w=185&h=139&m=p
+15:49:47	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): samaeararangua.com.br/fotos/foto.php?src=dicas_fotos_2015_06_08__10_33_30_c11_r40a87v34i80z.jpg&w=185&h=139&m=p
+15:49:47	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_05__14_52_32_.jpg&w=800&h=600&m=u
+15:49:48	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_02__12_31_46_.jpg&w=800&h=600&m=u
+15:49:48	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): samaeararangua.com.br/fotos/foto.php?src=dicas_fotos_2015_06_08__10_33_47_c10_r27j23u57t81e.jpg&w=185&h=139&m=p
+15:49:49	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): samaeararangua.com.br/fotos/foto.php?src=dicas_fotos_2015_06_08__10_37_41_c8_r14x05g63l80l.jpg&w=185&h=139&m=p
+15:49:50	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_02__12_29_27_.jpg&w=800&h=600&m=u
+15:49:50	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): samaeararangua.com.br/fotos/foto.php?src=dicas_fotos_2015_06_08__10_38_37_c7_r59k61l71k45z.jpg&w=185&h=139&m=p
+15:49:51	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): samaeararangua.com.br/fotos/foto.php?src=dicas_fotos_2015_06_08__10_39_24_c6_r46d23c43u17u.jpg&w=185&h=139&m=p
+15:49:51	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): www.samaeararangua.com.br/fotos/foto.php?src=ft_noticia_2024_12_02__12_27_01_.jpg&w=800&h=600&m=u
+15:49:52	Warning: 	HTML file (19041 bytes) retransferred due to lack of cache: https://www.samaeararangua.com.br/dicas/pagina/0
+15:49:54	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): https://www.samaeararangua.com.br/fotos/foto.php?src=dicas_fotos_2015_06_08__10_39_58_c5_r68l89i32s41s.jpg&w=600&h=400&m=p
+15:49:55	Error: 	"" (404) at link https://www.samaeararangua.com.br/servicos/10/<img class='left' src='/fotos/foto.php?src=nm_foto_2025_04_25__14_04_48_.pdf&w=302&h=226&m=u'%20height='226'%20width='302'> (from https://www.samaeararangua.com.br/servicos/10/decreto-que-altera-os-valores-da-tabela-de-consumo-samae-2025)
+15:49:55	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): samaeararangua.com.br/fotos/foto.php?src=dicas_fotos_2015_06_08__10_39_58_c5_r68l89i32s41s.jpg&w=185&h=139&m=p
+15:49:56	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): https://www.samaeararangua.com.br/fotos/foto.php?src=dicas_fotos_2015_06_08__10_40_32_c4_r67g45c24j50a.jpg&w=600&h=400&m=p
+15:49:56	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): samaeararangua.com.br/fotos/foto.php?src=dicas_fotos_2015_06_08__10_40_32_c4_r67g45c24j50a.jpg&w=185&h=139&m=p
+15:49:58	Error: 	"Not Found" (404) at link https://www.samaeararangua.com.br/images/icons/close.png (from https://www.samaeararangua.com.br/style.css)
+15:49:58	Error: 	"Not Found" (404) at link https://www.samaeararangua.com.br/images/parallax/parallax-bg.jpg (from https://www.samaeararangua.com.br/style.css)
+15:49:58	Error: 	"Not Found" (404) at link https://www.samaeararangua.com.br/images/icons/iconalt.svg (from https://www.samaeararangua.com.br/style.css)
+15:49:58	Error: 	"Not Found" (404) at link https://www.samaeararangua.com.br/images/icons/play.png (from https://www.samaeararangua.com.br/style.css)
+15:49:59	Warning: 	File not parsed, looks like binary: https://www.samaeararangua.com.br/css/fonts/font-icons.ttf
+15:50:01	Warning: 	File not parsed, looks like binary: https://www.samaeararangua.com.br/css/fonts/lined-icons.ttf
+15:50:01	Warning: 	File not parsed, looks like binary: https://www.samaeararangua.com.br/css/fonts/Simple-Line-Icons.ttf
+15:50:02	Error: 	"Not Found" (404) at link https://www.samaeararangua.com.br/css/fonts/demos/landing/images/hero/1.svg (from https://www.samaeararangua.com.br/css/fonts/font-icons.woff)
+
+HTTrack Website Copier/3.49-5 mirror complete in 22 minutes 34 seconds : 841 links scanned, 1131 files written (102815583 bytes overall) [100289383 bytes received at 74068 bytes/sec], 4524442 bytes transferred using HTTP compression in 199 files, ratio 27%, 2.8 requests per connection
+(13 errors, 303 warnings, 0 messages)
